@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/Fwra5Fna)
 # Project Instructions
 
 Follow the instructions here: https://vuxcode.netlify.app/new/we1/lessons/major-project-brief/
@@ -11,5 +12,5 @@ REMEMBER TO "COMMIT" YOUR CHANGES REGULARLY TO SHOW HOW YOU HAVE BUILT THIS PROJ
 > You can use this section of the file to keep notes about your project as you work on it
 
 # Project Summary
-
-> Before the final submission date you should include a "PROJECT SUMMARY" in this section here.
+This project is a colorful kindergarden website designed to create a friendly and welcoming experience for children and parents.The website includes information about the kindergarden, contact detalis,gallary, important goals. The design uses bright colors, playful layouts, simple naivgation to make the website easy to use and visually attractive. The website have clear menus and goals.
+The goal of the project is to give parents som free time by providing a safe, fun and caring enviroment for  children.
